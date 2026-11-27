@@ -7,7 +7,7 @@
 
 **Desenvolvedor Front-End** · São José dos Campos, SP
 
-Crio interfaces modernas, responsivas e focadas em uma boa experiência para quem usa. Trabalho com **React, TypeScript e JavaScript** no front-end e uso **Node.js** para desenvolver aplicações web completas.
+Crio interfaces modernas, responsivas e focadas em uma boa experiência para quem usa. Trabalho com **React, TypeScript, Python e JavaScript** no front-end e uso **Node.js** para desenvolver aplicações web completas.
 
 Atualmente curso **Engenharia de Software** e sigo evoluindo por meio de projetos práticos, explorando desde o design da interface até a implementação.
 
